@@ -1,0 +1,31 @@
+
+body {
+  background-color: maroon;
+  min-height: 100vh;
+  overflow: hidden;
+  margin: 0;
+}
+
+#ninja{
+  position: absolute;
+  left: 50%;
+  top:50%;
+  transform: translate(-50%, -50%);
+
+  img {
+    width: 100%;
+    height: auto;
+    -o-object-fit: cover;
+    object-fit: cover;
+  }
+
+  
+}
+
+canvas {
+width: 100vw;
+height: 100vh;
+display: block;
+background: url(../assets/bg.jpg) no-repeat center center;
+background-size: cover;
+}

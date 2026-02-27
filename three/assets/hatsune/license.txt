@@ -1,0 +1,11 @@
+Model Information:
+* title:	Hatsune Miku (Sonic Racing: CrossWorlds)
+* source:	https://sketchfab.com/3d-models/hatsune-miku-sonic-racing-crossworlds-600957acdc93459c8385b4607b425691
+* author:	Guilherme Navarro (https://sketchfab.com/guinavarro.al)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Hatsune Miku (Sonic Racing: CrossWorlds)" (https://sketchfab.com/3d-models/hatsune-miku-sonic-racing-crossworlds-600957acdc93459c8385b4607b425691) by Guilherme Navarro (https://sketchfab.com/guinavarro.al) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
